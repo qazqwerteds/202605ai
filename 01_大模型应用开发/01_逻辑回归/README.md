@@ -166,7 +166,7 @@ from sklearn.model_selection import train_test_split
 import matplotlib.pyplot as plt
 ```
 ### （2）数据集（鸢尾花）
-# 鸢尾花数据集：取前两个特征，做二分类（0 vs 非0）
+- 鸢尾花数据集：取前两个特征，做二分类（0 vs 非0）
 ```python
 iris = load_iris()
 X = iris.data[:, :2]  # 只取前两个特征，方便可视化
@@ -213,9 +213,9 @@ def binary_cross_entropy(y_true, y_pred):
     return loss
 ```
 ### （7）训练
-# 学习率说明：
-# 越大：收敛速度越快，但是精度差，容易震荡
-# 越小：速度越慢，精度好（误差接近0），但训练慢
+- 学习率说明：
+- 越大：收敛速度越快，但是精度差，容易震荡
+- 越小：速度越慢，精度好（误差接近0），但训练慢
 ```python
 lr = 0.01
 epochs = 500
