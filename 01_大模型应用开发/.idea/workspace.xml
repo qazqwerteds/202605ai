@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4f98c9a5-4316-4175-8d89-43410d37a840" name="更改" comment="11">
-      <change beforePath="$PROJECT_DIR$/01_逻辑回归/02.md" beforeDir="false" afterPath="$PROJECT_DIR$/01_逻辑回归/02.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_逻辑回归/01_逻辑回归的原理与基本计算.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/01_逻辑回归/01_逻辑回归的原理与基本计算.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +40,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.01_逻辑回归的算法.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
@@ -69,7 +71,8 @@
       <option name="presentableId" value="Default" />
       <updated>1780308649151</updated>
       <workItem from="1780308651178" duration="1937000" />
-      <workItem from="1780310667249" duration="1236000" />
+      <workItem from="1780310667249" duration="1398000" />
+      <workItem from="1780384634778" duration="558000" />
     </task>
     <task id="LOCAL-00001" summary="11">
       <option name="closed" value="true" />
@@ -95,7 +98,23 @@
       <option name="project" value="LOCAL" />
       <updated>1780311738114</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="11">
+      <option name="closed" value="true" />
+      <created>1780311916307</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1780311916307</updated>
+    </task>
+    <task id="LOCAL-00005" summary="11">
+      <option name="closed" value="true" />
+      <created>1780312055026</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1780312055026</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
