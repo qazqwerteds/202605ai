@@ -44,7 +44,6 @@
         - 神经网络
     - 深度学习
         - 神经网络+逻辑回归
-
 ### （2）概率建模
 - 为什么要取概率
 - $y = \begin{cases}1, & \hat{y} > 0 \\ 0, & \hat{y} \le 0 \end{cases}$
@@ -154,8 +153,8 @@
                 - 像素的变化：图像的一阶导数（图像特征：卷积运算：sobel算子，laplace算子）
 # 2. 逻辑回归的实现
 ## 2.1. 原生实现
-## 利用torch自动求导，其他全部原生实现
-## 包含：数据集、模型、sigmoid、损失、训练、评估
+- 利用torch自动求导，其他全部原生实现
+- 包含：数据集、模型、sigmoid、损失、训练、评估
 
 ### （1）使用的模块
 ```python
@@ -265,4 +264,226 @@ plt.xlabel("Epoch")
 plt.ylabel("Loss")
 plt.title("Training Loss")
 plt.show()
+```
+## 2.2.使用pytorch实现-函数实现
+- 使用pytorch的所有封装
+    - pytorch封装了张量，包含numpy中的所有运算（数组的操作，向量的运算，矩阵的运算）
+    - pytorch实现了自动求导
+    - pytorch实现了GPU的运算
+    - pytorch实现了函数的封装
+        - 损失函数
+        - 高级的矩阵运算
+        - 激活函数
+    - pytorch实现可训练权重（参数：parameters）的管理
+        - 提供计算框架的规范module
+        - 提供运算叠加（搭建神经网络非常方便）
+        - 提供权重更新的封装：优化器8
+    - pytorch实现了数据集管理的工具
+        - Dataset数据集规范
+        - DataLoader批次数据集的规范
+### （1）数据集
+- python加载类，函数的时候：
+    - 外部管理：
+        - 设置PYTHONPATH环境
+        - $PYTHON_HOME$/Lib/site-packages
+        - 当前路径：
+    - 内部管理：【.表示目录分离，目录与文件sklean/datasets/_base.py = sklearn.datasets._base.类，函数】
+        - 包路径
+        - 模块
+        - 类与函数
+```python
+from sklearn.datasets import load_iris
+import torch.nn.functional as functional
+data,target=load_iris(return_X_y=True)
+import torch
+x = torch.tensor(data[50:150],dtype=torch.float32) #构建张量，指定元素类型
+y = torch.tensor(target[0:100],dtype=torch.float32).view(100,1)
+```
+### （2）定义可训练参数
+```python
+w = torch.randn(1,4)
+b = torch.randn(1)
+
+w.requires_grad = True
+b.requires_grad = True #可训练参数
+```
+### （3）使用torch的线性运算替代定制的线性运算
+```python
+from torch.nn import functional
+y_=functional.linear(x,w,b)
+y_.shape
+```
+### （4）使用torch的sigmoid函数替代定制的sigmoid函数
+```python
+z=torch.sigmoid(y_) #计算概率
+z.shape
+```
+### （5）使用torch的binary_cross_entropy替代定制的binary_cros_entropy
+```python
+loss=functional.binary_cross_entropy(z,y,reduction="mean")
+loss
+```
+### （6）使用torch完成训练
+```python
+epochs=10000
+learning_rate=0.001
+
+for e in range(epochs):
+    # 1.推理+概率
+    y_=functional.linear(x,w,b)
+    y_=torch.sigmoid(y_)
+    # 2.计算损失
+    loss=functional.binary_cross_entropy(y_,y)
+    # 3.自动求导
+    loss.backward()
+    with torch.no_grad():
+        # 4.梯度更新
+        w.data-=learning_rate*w.grad
+        b.data-=learning_rate*b.grad
+    # 5.梯度清零
+    w.grad.zero_()
+    b.grad.zero_()
+    # 验证损失值。验证准确率
+    if e % 100==0:
+        print(f"轮数：{e:05d}/{epochs},损失值：{loss.detach().item()}",end="")
+        # 克隆新变量，不再修改y_
+        y_pred = y_.clone()
+        y_pred[y_pred>0.5]=1
+        y_pred[y_pred<=0.5]=0
+        # 计算准确率
+        corr_rate=(y_pred==y).float().mean()
+        print(f",准确率：{corr_rate*100:.2f}%")
+print("训练完毕")
+```
+## 2.3.pytorch实现-module实现
+- torch.nn(层Layer)
+    - 卷积层
+    - 线性层
+    - Transformer层
+    - 池化层
+    - 激活层
+    - Dropout层
+    - 损失层
+- torch.optim
+    - Adam
+    - AdamW
+- torch.utils.data:
+    - 数据集Dataset
+    - 批次数据集DataLoader
+    ### （1）数据集
+```python
+import torch
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from torch.utils.data import Dataset, DataLoader
+from torch import nn
+from torch.optim import Adam #优化器
+class IrisDataset(Dataset):
+    """
+        鸢尾花数据集实现
+    """
+    # 1.构造器
+    def __init__(self):
+        """构造器"""
+        # 调用父类构造器
+        super(IrisDataset,self).__init__()
+        # 加载IRIS数据集
+        data,target = load_iris(return_X_y=True)
+        # 转换为张量
+        self.x = torch.tensor(data[50:150],dtype=torch.float32) 
+        self.y = torch.tensor(target[:100],dtype=torch.float32).view(-1,1)   # 自动推算是多大
+    # 2.数据集的访问
+    def __getitem__(self,idx): # 重载下标运算符
+        """
+            下标运算符
+        Args:
+            idx:数据下标
+        Return：
+            （样本，标签）
+        Usage: 实例
+        """
+        return self.x[idx],self.y[idx]
+    # 3.数据集的长度（可选）
+    def __len__(self):  # 重载长度运算符
+        """len运算符重载"""
+        return self.x.shape[0]   # 数据个数
+```
+### （2）批次数据集
+```python
+loader = DataLoader(ds,batch_size=10,shuffle=True)
+for x,y in loader:
+    print(x,y)
+    break
+```
+### （3）实现模型
+```python
+# 逻辑回归的预测模型
+class LogistModel(nn.Module):
+    """逻辑回归模型"""
+    def __init__(self,in_features=4,out_features=1):
+        super(LogistModel,self).__init__() #构造器的所有self成员变量，会自动成为可训练参数
+        # linear自动定义w,b,而且定义的w，b默认就是requires_gtad=True
+        self.fc=nn.Linear(   # 分类器
+            in_features=in_features,
+            out_features=out_features,
+            bias=True
+        ) #Layer
+        self.sigmoid=nn.Sigmoid() #Layer
+    def forward(self,x):
+        y_=self.fc(x)   # 可调用对象 __call__==forward
+        y_=self.sigmoid(y_)
+        return y_
+```
+### （4）训练
+- 1.批次数据集
+- 2.损失函数
+- 3.优化器
+- 4.模型（推理）
+- 5.评估
+- 6.保存/加载
+- 7.推理
+```python
+# 1. 数据集
+ds=IrisDataset()
+loader=DataLoader(ds,batch_size=20,shuffle=True)
+
+# 2. 模型
+model = LogistModel(4,1)
+# 3. 损失函数
+loss_f=nn.BCELoss() #相关函数对象（可调用对象）
+# 4. 优化器
+optimizer=Adam(params=model.parameters(),lr=0.0001)  # 指定需要训练的参数（可更新参数）
+# 5. 超参数（轮数，学习率）
+epochs=10000
+# 6. 训练（推理，损失，自动求导，梯度更新，梯度清零，评估【可选】）
+```
+```python
+#轮数
+device = "cuda"
+model.to(device) 
+for e in range(epochs):
+    # 批次数据集
+    for x, y in  loader:
+        x = x.to(device)
+        y = y.to(device)
+        # 1. 推理
+        y_ = model(x)
+        # 2. 计算损失
+        # y = y.view(-1, 1)
+        loss = loss_f(y_, y)
+        # 3. 自动求导
+        loss.backward()
+        # 4. 梯度更新
+        optimizer.step()   # 梯度更新
+        # 5. 梯度清零
+        optimizer.zero_grad()
+            # 模型评估（损失，准确度）
+    with torch.no_grad():
+        y_[y_ >= 0.5] = 1
+        y_[y_ <  0.5] = 0
+        c_r = (y_ == y).float().mean()
+        if e % 100 == 0:
+            print(F"轮次：{e:05d}/{epochs}, 损失值：{loss.item():.4f}, 准确率：{c_r * 100:.2f}%")
+
+print("====训练完毕====")
 ```
