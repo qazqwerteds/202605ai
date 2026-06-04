@@ -1,7 +1,7 @@
 # 大模型
 
 ## 1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md">逻辑回归</a>
-### 1. 逻辑建模与原理
+### 1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#1-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%8E%9F%E7%90%86">逻辑建模与原理</a>
     - 1.1. 基本思维模式
         - (1) 分类建模
         - (2) 概率建模
