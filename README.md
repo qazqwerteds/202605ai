@@ -8,7 +8,7 @@
         - (3) 误差模型
         - (4) 梯度下降
     - 1.2. 知识点补充
-### 2. 逻辑回归的原生实现（原生，pytorch函数）
+### 2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#2-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%AE%9E%E7%8E%B0">逻辑回归的原生实现（原生，pytorch函数）</a>
     - 原生实现：利用torch自动求导，其他全部原生实现
         - (1) 使用的模块
         - (2) 数据集（鸢尾花）
@@ -19,7 +19,7 @@
         - (7) 训练
         - (8) 模型评估（测试集）
         - (9) 绘制损失曲线
-### 3. 逻辑回归的Module实现（优化器，模型保存，模型评估，GPU）
+### 3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#3-pytorch%E5%AE%9E%E7%8E%B0-module%E5%AE%9E%E7%8E%B0">逻辑回归的Module实现（优化器，模型保存，模型评估，GPU）</a>
     - 使用pytorch实现-函数实现
         - （1）数据集
         - （2）定义可训练参数
@@ -32,7 +32,7 @@
         - （2）批次数据集
         - （3）实现模型
         - （4）训练
-### 4. 逻辑回归的应用示例
+### 4. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#4-%E6%B7%B1%E5%BA%A6%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C"> 逻辑回归的应用示例</a>
     - 多层神经元构成的深度神经网络
         - （1）构建一个四层FF的神经网络
         - （2）数据集
