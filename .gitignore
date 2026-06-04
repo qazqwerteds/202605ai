@@ -1,4 +1,5 @@
 ./97resources
 ./98datasets
 ./99models
-./**/.ipynb_checkpoints
+**/.ipynb_checkpoints/
+*.pt
