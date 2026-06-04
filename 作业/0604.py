@@ -62,7 +62,7 @@ class IrisDataset(Dataset):
         # 加载数据集
         _data,_target=load_iris(return_X_y=True)
         # 转成张量
-        self._x=torch.tensor(_data[:100],dtype=torch.float32)
+        self._x=torch.tensor(_data[50:150],dtype=torch.float32)
         self._y=torch.tensor(_target[:100],dtype=torch.float32).view(-1,1)
         
     def __getitem__(self,index):
@@ -107,7 +107,7 @@ loader=DataLoader(ds,batch_size=10,shuffle=True)
 loss_f=nn.BCELoss()
 # 4. 超参数
 epochs=1000
-lr=0.001
+lr=0.0001
 # 5. 优化器
 from torch.optim import Adam
 optimizer=Adam(model.parameters(),lr=lr)
