@@ -180,7 +180,7 @@ feature_pairs = [
     (1, 3, '花萼宽度', '花瓣宽度')    # 花萼宽度和花瓣宽度
 ]
 """
-ds=IrisDataset()
+ds=IrisDataset()       
 loader=DataLoader(ds,batch_size=100,shuffle=True)
 import matplotlib.pyplot as plt
 plt.rcParams["font.family"]=["Microsoft Yahei"]
