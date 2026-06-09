@@ -1,5 +1,9 @@
-./97resources
-./98datasets
-./99models
+**/97resources/
+**/98datasets/
+**/99models/
 **/.ipynb_checkpoints/
 *.pt
+**/datasets/
+**/__pycache__/
+**/.jpg/
+*.png
