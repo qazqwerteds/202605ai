@@ -5,5 +5,5 @@
 *.pt
 **/datasets/
 **/__pycache__/
-**/.jpg/
+*.jpg
 *.png
