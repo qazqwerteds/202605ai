@@ -41,7 +41,7 @@
     <bool>true</bool>
    </property>
    <attribute name="buttonGroup">
-    <string notr="true">btn_texiao</string>
+    <string notr="true">buttonGroup</string>
    </attribute>
   </widget>
   <widget class="QRadioButton" name="rdo_conv">
@@ -57,7 +57,7 @@
     <string>卷积特征</string>
    </property>
    <attribute name="buttonGroup">
-    <string notr="true">btn_texiao</string>
+    <string notr="true">buttonGroup</string>
    </attribute>
   </widget>
   <widget class="QRadioButton" name="rod_blur">
@@ -73,7 +73,7 @@
     <string>高斯模糊</string>
    </property>
    <attribute name="buttonGroup">
-    <string notr="true">btn_texiao</string>
+    <string notr="true">buttonGroup</string>
    </attribute>
   </widget>
   <widget class="QRadioButton" name="rdo_sober">
@@ -89,7 +89,7 @@
     <string>Sobel算子</string>
    </property>
    <attribute name="buttonGroup">
-    <string notr="true">btn_texiao</string>
+    <string notr="true">buttonGroup</string>
    </attribute>
   </widget>
   <widget class="QLabel" name="lbl_video">
@@ -129,6 +129,6 @@
  <resources/>
  <connections/>
  <buttongroups>
-  <buttongroup name="btn_texiao"/>
+  <buttongroup name="buttonGroup"/>
  </buttongroups>
 </ui>

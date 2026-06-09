@@ -22,29 +22,46 @@ class Ui_Video(object):
     def setupUi(self, Video):
         if not Video.objectName():
             Video.setObjectName(u"Video")
-        Video.resize(430, 362)
+        Video.resize(570, 353)
+        Video.setStyleSheet(u"QRadioButton{\n"
+"	color:\"red\";\n"
+"	font_size:15px;\n"
+"}")
         self.rdo_none = QRadioButton(Video)
-        self.btn_texiao = QButtonGroup(Video)
-        self.btn_texiao.setObjectName(u"btn_texiao")
-        self.btn_texiao.addButton(self.rdo_none)
+        self.buttonGroup = QButtonGroup(Video)
+        self.buttonGroup.setObjectName(u"buttonGroup")
+        self.buttonGroup.addButton(self.rdo_none)
         self.rdo_none.setObjectName(u"rdo_none")
-        self.rdo_none.setGeometry(QRect(300, 70, 104, 24))
+        self.rdo_none.setGeometry(QRect(380, 60, 104, 24))
+        self.rdo_none.setStyleSheet(u"QRadioButton{\n"
+"	color:\"red\";\n"
+"	font_size:15px;\n"
+"}")
         self.rdo_none.setChecked(True)
         self.rdo_conv = QRadioButton(Video)
-        self.btn_texiao.addButton(self.rdo_conv)
+        self.buttonGroup.addButton(self.rdo_conv)
         self.rdo_conv.setObjectName(u"rdo_conv")
-        self.rdo_conv.setGeometry(QRect(300, 100, 104, 24))
+        self.rdo_conv.setGeometry(QRect(380, 100, 104, 24))
         self.rod_blur = QRadioButton(Video)
-        self.btn_texiao.addButton(self.rod_blur)
+        self.buttonGroup.addButton(self.rod_blur)
         self.rod_blur.setObjectName(u"rod_blur")
-        self.rod_blur.setGeometry(QRect(300, 130, 104, 24))
+        self.rod_blur.setGeometry(QRect(380, 140, 104, 24))
         self.rdo_sober = QRadioButton(Video)
-        self.btn_texiao.addButton(self.rdo_sober)
+        self.buttonGroup.addButton(self.rdo_sober)
         self.rdo_sober.setObjectName(u"rdo_sober")
-        self.rdo_sober.setGeometry(QRect(300, 160, 104, 24))
+        self.rdo_sober.setGeometry(QRect(380, 180, 104, 24))
         self.lbl_video = QLabel(Video)
         self.lbl_video.setObjectName(u"lbl_video")
-        self.lbl_video.setGeometry(QRect(0, 20, 291, 351))
+        self.lbl_video.setGeometry(QRect(10, 10, 320, 240))
+        self.lbl_video.setStyleSheet(u"#lbl_video{\n"
+"	border-width:2px;\n"
+"	border-style:solid;\n"
+"	border-top-color:gray;\n"
+"	border-left-color:gray;\n"
+"	border-bottom-color:white;\n"
+"	border-right-color:white;\n"
+"	border-radius:15px\n"
+"}")
         self.lbl_video.setFrameShape(QFrame.Shape.Box)
         self.lbl_video.setFrameShadow(QFrame.Shadow.Sunken)
         self.lbl_video.setLineWidth(2)
