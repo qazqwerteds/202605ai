@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Video</class>
+ <widget class="QDialog" name="Video">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>430</width>
+    <height>362</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>视频与图像处理特效应用</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QRadioButton{
+	color:&quot;red&quot;;
+	font_size:15px;
+}</string>
+  </property>
+  <widget class="QRadioButton" name="rdo_none">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>70</y>
+     <width>104</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton{
+	color:&quot;red&quot;;
+	font_size:15px;
+}</string>
+   </property>
+   <property name="text">
+    <string>无特效</string>
+   </property>
+   <property name="checked">
+    <bool>true</bool>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">btn_texiao</string>
+   </attribute>
+  </widget>
+  <widget class="QRadioButton" name="rdo_conv">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>100</y>
+     <width>104</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>卷积特征</string>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">btn_texiao</string>
+   </attribute>
+  </widget>
+  <widget class="QRadioButton" name="rod_blur">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>130</y>
+     <width>104</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>高斯模糊</string>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">btn_texiao</string>
+   </attribute>
+  </widget>
+  <widget class="QRadioButton" name="rdo_sober">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>160</y>
+     <width>104</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Sobel算子</string>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">btn_texiao</string>
+   </attribute>
+  </widget>
+  <widget class="QLabel" name="lbl_video">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>10</y>
+     <width>291</width>
+     <height>351</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#lbl_video{
+	border-width:2px;
+	border-style:solid;
+	border-top-color:gray;
+	border-left-color:gray;
+	border-bottom-color:white;
+	border-right-color:white;
+	border-radius:15px
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Sunken</enum>
+   </property>
+   <property name="lineWidth">
+    <number>2</number>
+   </property>
+   <property name="text">
+    <string>视频显示区</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+ <buttongroups>
+  <buttongroup name="btn_texiao"/>
+ </buttongroups>
+</ui>
