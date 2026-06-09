@@ -64,14 +64,15 @@
     - （4）训练模型
     - （5）执行训练
     - （6）推理模型
-## 3. 图像与机器视觉
-### 1. 图像基础
+## 3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md">图像与机器视觉</a>
+### 1.1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#1-%E5%9B%BE%E5%83%8F%E5%9F%BA%E7%A1%80">图像基础</a>
 - OpenCV中图像
     - （1）图像的内存表示-numpy的矩阵
     - （2）颜色空间
     - （3）像素的操作
 - torch中的数据集加载的图像
     - （1）使用opencv读取torch保存的图像
+### 1.2. <a href="[t](https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#12-torch%E4%B8%AD%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86%E5%8A%A0%E8%BD%BD%E7%9A%84%E5%9B%BE%E5%83%8F)">orch中的数据集加载的图像</a>
 ## 4. 项目应用
 - 1. Qt应用编程
 - 2. 编程模式
