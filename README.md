@@ -1,14 +1,14 @@
 # 大模型
 
 ## 1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md">逻辑回归</a>
-### 1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#1-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%8E%9F%E7%90%86">逻辑建模与原理</a>
+### 1.1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#1-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%8E%9F%E7%90%86">逻辑建模与原理</a>
     - 1.1. 基本思维模式
         - (1) 分类建模
         - (2) 概率建模
         - (3) 误差模型
         - (4) 梯度下降
     - 1.2. 知识点补充
-### 2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#2-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%AE%9E%E7%8E%B0">逻辑回归的原生实现（原生，pytorch函数）</a>
+### 1.2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#2-%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92%E7%9A%84%E5%AE%9E%E7%8E%B0">逻辑回归的原生实现（原生，pytorch函数）</a>
 - 原生实现：利用torch自动求导，其他全部原生实现
     - (1) 使用的模块
     - (2) 数据集（鸢尾花）
@@ -19,7 +19,7 @@
     - (7) 训练
     - (8) 模型评估（测试集）
     - (9) 绘制损失曲线
-### 3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#3-pytorch%E5%AE%9E%E7%8E%B0-module%E5%AE%9E%E7%8E%B0">逻辑回归的Module实现（优化器，模型保存，模型评估，GPU）</a>
+### 1.3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#3-pytorch%E5%AE%9E%E7%8E%B0-module%E5%AE%9E%E7%8E%B0">逻辑回归的Module实现（优化器，模型保存，模型评估，GPU）</a>
 - 使用pytorch实现-函数实现
     - （1）数据集
     - （2）定义可训练参数
@@ -32,7 +32,7 @@
     - （2）批次数据集
     - （3）实现模型
     - （4）训练
-### 4. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#4-%E6%B7%B1%E5%BA%A6%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C"> 逻辑回归的应用示例</a>
+### 1.4. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/01_%E9%80%BB%E8%BE%91%E5%9B%9E%E5%BD%92/README.md#4-%E6%B7%B1%E5%BA%A6%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C"> 逻辑回归的应用示例</a>
 - 多层神经元构成的深度神经网络
     - （1）构建一个四层FF的神经网络
     - （2）数据集
@@ -42,7 +42,7 @@
     - （2）分类效果可视化
     - （3）训练数据分析
 ## 2. <a href="https://gitee.com/ba-iahui/ai202605/tree/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0">深度学习</a>
-### 1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/README.md#1-%E5%85%A8%E8%BF%9E%E6%8E%A5%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%A4%9A%E5%88%86%E7%B1%BB">多分类与神经网络</a>
+### 2.1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/README.md#1-%E5%85%A8%E8%BF%9E%E6%8E%A5%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%A4%9A%E5%88%86%E7%B1%BB">多分类与神经网络</a>
 - 全连接神经网络的多分类实现
     - （1）全连接网络模型的实现
     - （2）数据集
@@ -52,7 +52,7 @@
     - 一般神经网络的构造思路
     - （1）手写数字数据集（机器视觉）
     - （2）构造全连接网络
-### 2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/README.md#2-%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C">卷积神经网络</a>
+### 2.2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/README.md#2-%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C">卷积神经网络</a>
 - 图像特征
     - （1）opencv图像的读写
     - （2）卷积运算
@@ -65,14 +65,24 @@
     - （5）执行训练
     - （6）推理模型
 ## 3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md">图像与机器视觉</a>
-### 1.1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#1-%E5%9B%BE%E5%83%8F%E5%9F%BA%E7%A1%80">图像基础</a>
+### 3.1. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#1-%E5%9B%BE%E5%83%8F%E5%9F%BA%E7%A1%80">图像基础</a>
 - OpenCV中图像
     - （1）图像的内存表示-numpy的矩阵
     - （2）颜色空间
     - （3）像素的操作
 - torch中的数据集加载的图像
     - （1）使用opencv读取torch保存的图像
-### 1.2. <a href="[t](https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#12-torch%E4%B8%AD%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86%E5%8A%A0%E8%BD%BD%E7%9A%84%E5%9B%BE%E5%83%8F)">orch中的数据集加载的图像</a>
+### 3.2. <a href="[t](https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#12-torch%E4%B8%AD%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86%E5%8A%A0%E8%BD%BD%E7%9A%84%E5%9B%BE%E5%83%8F)">AlexNet模型的理解与实现</a>
+- AlexNet的模型理解
+    - （1）AlexNet模型结构示意图
+    - （2）AlexNet模型结构说明
+- Alex网络的实现
+    - （1）模型
+    - （2）数据集
+    - （3）验证实现
+    - （4）训练实现
+    - （5）训练运行
+    - （6）推理实现
 ## 4. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/05_%E5%BA%94%E7%94%A8/01_%E8%A7%86%E9%A2%91%E4%B8%8E%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86/README.md">项目应用</a>
 - 1. Qt应用编程
 - 2. 编程模式

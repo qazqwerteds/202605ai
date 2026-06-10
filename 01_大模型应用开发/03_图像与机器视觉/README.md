@@ -20,3 +20,29 @@
 - opencv,matplotlib的读取torch保存的图像
     - torch保存的图像是0-1的float32
     - opencv保存的是0-255的uint8
+# 2. AlexNet网络模型
+## 2.1. AlexNet模型理解
+### （1）AlexNet模型结构示意图
+- ![98dc70f047cf1c4ea4d37b9533d9523e.jpg](attachment:cb9b10f3-8bfb-4a70-b9b5-8576b5fb9355.jpg)
+### （2）AlexNet模型结构说明
+- 卷积核的运算对图像大小的影响
+    - $\boxed{\rm{输出大小} = \dfrac{\rm{输入大小} - \rm{核大小} + 2 \times \rm{补边大小}}{\rm{步长}} + 1}$
+
+## 2.2. AlexNet的实现
+### （1）模型
+- 从今以后：
+    - 如果模型中使用了Dropout，BatchNorm，LayerNorm，...
+    - 模型分成两种模式：
+        - 训练模式：model.train()
+            - Dropout有效
+        - 评估推理模式:model.eval()
+            - Dropout无效
+### （2）数据集
+- 数据集的使用难度提升：
+    - 最简单：鸢尾花：4长度向量，直接使用（转换为张量）
+    - 最简单书写数字数据集，下载，转换为张量/自动的归一化
+    - 普通：分类
+        - 按照目录存放，每个目录一个类别
+### （3）验证实现
+### （4）训练实现
+### （5）训练运行
