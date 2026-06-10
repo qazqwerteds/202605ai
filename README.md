@@ -72,7 +72,7 @@
     - （3）像素的操作
 - torch中的数据集加载的图像
     - （1）使用opencv读取torch保存的图像
-### 3.2. <a href="[t](https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#12-torch%E4%B8%AD%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86%E5%8A%A0%E8%BD%BD%E7%9A%84%E5%9B%BE%E5%83%8F)">AlexNet模型的理解与实现</a>
+### 3.2. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#2-alexnet%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B">AlexNet模型的理解与实现</a>
 - AlexNet的模型理解
     - （1）AlexNet模型结构示意图
     - （2）AlexNet模型结构说明
