@@ -64,7 +64,7 @@
     - （4）训练模型
     - （5）执行训练
     - （6）推理模型
-### 2.3. 深度学习框架torch基础
+### 2.3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/02_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/03_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6torch%E5%9F%BA%E7%A1%80.ipynb">深度学习框架torch基础</a>
 - （1）张量的创建
 - （2）张量属性
 - （3）张量的访问与读写
