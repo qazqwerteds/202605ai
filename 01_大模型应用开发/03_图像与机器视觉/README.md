@@ -51,9 +51,9 @@
 - VGG网络说明深度网络存在可能（理论）
 - ResNet说明深度神经网络可以无穷叠加
 ### （1）网络结构示意图
-- c:\Users\lenovo\Documents\xwechat_files\wxid_mkiw25llh78822_3d12\temp\RWTemp\2026-06\791feda4e00d67709639b4e387f7b3ca\fa92cf5e2924cacdec3b44e4be8d27d6.jpg
+
 ### （2）网络参数
-- c:\Users\lenovo\Documents\xwechat_files\wxid_mkiw25llh78822_3d12\temp\RWTemp\2026-06\791feda4e00d67709639b4e387f7b3ca\41fa200b3dd81085c574593e9d90f0ec.png
+
 ## 3.2. VGG的网络实现
 ### （1）模型实现
 ### （2）数据集
