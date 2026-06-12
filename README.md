@@ -93,7 +93,7 @@
     - （4）训练实现
     - （5）训练运行
     - （6）推理实现
-### 3.3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#2-alexnet%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B">VGG网络模型</a>
+### 3.3. <a href="https://gitee.com/ba-iahui/ai202605/blob/master/01_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/03_%E5%9B%BE%E5%83%8F%E4%B8%8E%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md#3-vgg%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B">VGG网络模型</a>
 - VGG网络模型
     - VGG网络说明深度网络存在可能（理论）
     - ResNet说明深度神经网络可以无穷叠加
