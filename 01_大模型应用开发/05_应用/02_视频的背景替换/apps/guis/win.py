@@ -12,7 +12,7 @@ class MeetingDialog(QDialog):
         self.ui = Ui_meeting()
         self.ui.setupUi(self)
         self.ui.buttonGroup.buttonClicked.connect(self.changeBackground)
-
+        self.ui.btnBack1.setChecked(True)  # 设置按钮为选择状态
         ################### 视频采集任务
 
         self.video_task = MeetingVideo()
